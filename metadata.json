@@ -1,0 +1,6 @@
+{
+  "name": "Twin Trace",
+  "description": "100% offline Android duplicate photo, video, and audio detector with SHA-256 verification, Best-to-Keep recommendations, Twin Score dashboard, and English/Hindi support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
